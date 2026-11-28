@@ -594,6 +594,8 @@
       
         
       
+        
+      
     
     
     
@@ -637,6 +639,29 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/0.16.0a11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    0.16.0a11
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -4468,24 +4493,26 @@ back near the input intensity scale after internal normalization.</p>
 orders of magnitude accessible without sacrificing spinner precision. Do not
 treat the ends of a slider as validated parameter limits.</p>
 <h2 id="bundled-examples">Bundled examples<a class="headerlink" href="#bundled-examples" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Example</th>
-<th>Purpose</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>deconvolution-2d</code></td>
-<td>2D measured PSF with RL and RL-TV parallel branches.</td>
-</tr>
-<tr>
-<td><code>deconvolution-3d</code></td>
-<td><code>ZYX</code> measured PSF and volumetric restoration branches sharing one visible <code>float32</code> Preserve conversion, with 25 authored iterations and <code>filter_epsilon=1e-12</code>.</td>
-</tr>
-</tbody>
-</table>
+<p><strong>Restore synthetic fluorescence cells (3D RL-TV)</strong> (new in 0.16.0a11): open
+<strong>Open example…</strong> and search for <strong>fluorescence cells</strong>. The stack and the
+PSF used to blur it are bundled, so no files or GPU are needed.</p>
+<ol>
+<li>Select the blurred input. In the upper-left cell, look for small rings
+   near the dark centre and curved filaments around it.</li>
+<li>Choose <strong>Calculate</strong>, then select <strong>Richardson-Lucy TV Deconvolution</strong>.
+   Compare the same slice or projection at the same contrast limits. The
+   restoration uses the prepared 3D PSF and ten iterations.</li>
+<li>Follow the graph through background subtraction and Gaussian smoothing,
+   both applied per XY plane. Comparing these outputs with the RL-TV result
+   shows which changes come from restoration and which from later processing.</li>
+</ol>
+<p>To explore execution speed on a supported GPU, switch to <strong>Custom</strong> and
+use <a href="../../how-to/choose-compute/"><strong>Find fastest</strong></a>. It times alternatives
+on your machine; it does not choose the best restoration settings.</p>
+<p>For a direct <strong>RL versus RL-TV</strong> comparison, choose <code>deconvolution-2d</code> or
+<strong>Compare 3D RL and RL-TV on beads</strong> (<code>deconvolution-3d-compare</code> in 0.16.0a11).
+Both branches of the compact 3D example use the same intensity input, PSF
+and 25 iterations. In 0.16.0a10, this bead comparison is <code>deconvolution-3d</code>.</p>
 <p>Real bead-PSF and representative microscopy validation remains a high-priority
 evidence gap; see <a href="../../reference/validation-status/">validation status</a>.</p>
 
@@ -4508,7 +4535,7 @@ evidence gap; see <a href="../../reference/validation-status/">validation status
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 9, 2026 12:07:21 UTC">September 9, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 28, 2026 21:24:32 UTC">November 28, 2026</span>
   </span>
 
     
