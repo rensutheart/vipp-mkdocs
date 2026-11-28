@@ -37,10 +37,10 @@ hide:
 <p class="vipp-image-caption">A complete label-cleanup graph shown in 0.15.0a1. In 0.15.0a2, the pictured Preview menu is called Display settings. For day-to-day authoring, enlarge or undock VIPP so the graph remains the primary work surface.</p>
 
 !!! warning "Alpha release: validate before interpreting"
-    This manual covers **napari-vipp 0.16.0a10**. Download
+    This manual covers **napari-vipp 0.16.0a11**. Download
     only from the canonical
-    [GitHub release](https://github.com/rensutheart/napari-vipp/releases/tag/v0.16.0a10)
-    or [PyPI page](https://pypi.org/project/napari-vipp/0.16.0a10/).
+    [GitHub release](https://github.com/rensutheart/napari-vipp/releases/tag/v0.16.0a11)
+    or [PyPI page](https://pypi.org/project/napari-vipp/0.16.0a11/).
     Verify every intentionally unsigned Windows or macOS installer against its
     official checksum before opening it.
     Do not treat unperformed external fresh-machine or novice checks as passes.
@@ -49,6 +49,13 @@ hide:
     Treat visual inspection, reference data, and domain review as part of the
     analysis—not as optional cleanup after it.
 
+!!! note "New in 0.16.0a11"
+    [Synthetic fluorescence restoration](releases/0.16.0a11.md) adds a cell-like
+    3D stack and its known simulated PSF, while keeping the small RL/RL-TV bead
+    comparison available. The per-XY cleanup steps are separate from volumetric
+    restoration. This example-focused patch does not change the scientific
+    operation algorithms or include AI application features.
+
 !!! note "New in 0.16.0a10"
     [Recent workflows, live Crop bounds and reader refresh](releases/0.16.0a10.md)
     make saved workflows easier to reopen, clarify Crop previews on Windows,
@@ -56,10 +63,10 @@ hide:
     features are excluded from this 0.16 patch.
 
 !!! important "Upgrading to 0.16"
-    0.16.0a10 writes workflow schema 6. Valid schema-3, schema-4, and schema-5
+    0.16.0a11 writes workflow schema 6. Valid schema-3, schema-4, and schema-5
     workflows migrate explicitly; cached results and source pixels are not
     saved in workflow JSON, and generated Python is pinned to its creator
-    version. Read the [0.16.0a10 release notes](releases/0.16.0a10.md) before upgrading and
+    version. Read the [0.16.0a11 release notes](releases/0.16.0a11.md) before upgrading and
     revalidate calculated results afterward.
 
     Batch configs and manifests are version 6. Verified resume requires a
@@ -109,7 +116,7 @@ flowchart LR
 | Ask a question or report a reproducible problem | [Support routes](troubleshooting/report-a-problem.md) |
 | Prepare methods and provenance for a paper | [Report a VIPP analysis](scientific-practice/reporting.md) |
 | Choose and verify CPU/GPU execution | [CPU and GPU compute](how-to/choose-compute.md) |
-| Review everything changed in this alpha | [0.16.0a10 release notes](releases/0.16.0a10.md) |
+| Review everything changed in this alpha | [0.16.0a11 release notes](releases/0.16.0a11.md) |
 | Contribute a node or documentation fix | [Contributor guide](developer/index.md) |
 
 The application is developed in the

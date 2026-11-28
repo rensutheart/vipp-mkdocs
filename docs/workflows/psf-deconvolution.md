@@ -286,7 +286,7 @@ treat the ends of a slider as validated parameter limits.
 
 ## Bundled examples
 
-**Restore synthetic fluorescence cells (3D RL-TV)** (unreleased): open
+**Restore synthetic fluorescence cells (3D RL-TV)** (new in 0.16.0a11): open
 **Open example…** and search for **fluorescence cells**. The stack and the
 PSF used to blur it are bundled, so no files or GPU are needed.
 
@@ -304,7 +304,7 @@ use [**Find fastest**](../how-to/choose-compute.md). It times alternatives
 on your machine; it does not choose the best restoration settings.
 
 For a direct **RL versus RL-TV** comparison, choose `deconvolution-2d` or
-**Compare 3D RL and RL-TV on beads** (`deconvolution-3d-compare`, unreleased).
+**Compare 3D RL and RL-TV on beads** (`deconvolution-3d-compare` in 0.16.0a11).
 Both branches of the compact 3D example use the same intensity input, PSF
 and 25 iterations. In 0.16.0a10, this bead comparison is `deconvolution-3d`.
 

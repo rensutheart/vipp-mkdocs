@@ -1,6 +1,6 @@
 # Example Workflows
 
-VIPP 0.16.0a10 contains **35** registered example workflows under:
+VIPP 0.16.0a11 contains **36** registered example workflows under:
 
 ```text
 examples/
@@ -9,7 +9,7 @@ examples/
 They are intended for regression tests, screenshots, tutorials, and manual
 review.
 
-!!! info "Unreleased: 3D fluorescence restoration"
+!!! info "New in 0.16.0a11: 3D fluorescence restoration"
     Under **Open example…**, search for **fluorescence cells** to restore
     filaments and rings in a simulated cell stack. The original small
     comparison is still available: search for **beads** to compare RL and
@@ -97,7 +97,7 @@ instead asks for a working folder before opening the configured batch workspace.
 
 ## Workflow Index
 
-### Unreleased restoration examples
+### Restoration examples — updated in 0.16.0a11
 
 | File | Inputs | Purpose |
 | --- | --- | --- |
@@ -175,8 +175,8 @@ Use:
 python scripts\launch_vipp_intensity_workflow.py <name>
 ```
 
-Use `--list` to print your version's exact IDs. Unreleased changes to the
-0.16.0a10 catalogue are marked below.
+Use `--list` to print your version's exact IDs. The list below reflects the
+0.16.0a11 catalogue.
 
 | ID | Example title |
 | --- | --- |
@@ -207,8 +207,8 @@ Use `--list` to print your version's exact IDs. Unreleased changes to the
 | `colocalization-overlap` | Colocalization, Overlap & Object Counts (**New in 0.15.0a5**) |
 | `object-colocalization` | Object Colocalization Association |
 | `deconvolution-2d` | 2D Richardson-Lucy / TV Deconvolution |
-| `deconvolution-3d` | Restore synthetic fluorescence cells (3D RL-TV) (unreleased replacement for 3D Richardson-Lucy / TV Deconvolution) |
-| `deconvolution-3d-compare` | Compare 3D RL and RL-TV on beads (unreleased) |
+| `deconvolution-3d` | Restore synthetic fluorescence cells (3D RL-TV) (updated in 0.16.0a11; replaces the earlier bead workflow at this ID) |
+| `deconvolution-3d-compare` | Compare 3D RL and RL-TV on beads (retained under this ID in 0.16.0a11) |
 | `registration-translation` | Subpixel 2D Registration (new in 0.16.0a2) |
 | `registration-rigid-3d` | Anisotropic 3D Rigid Registration (new in 0.16.0a2) |
 | `registration-time-series` | Whole-volume XYZ Drift Correction (new in 0.16.0a2) |
