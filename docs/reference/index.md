@@ -5,6 +5,7 @@ task sequences.
 
 | Page | Use |
 | --- | --- |
+| [0.16.0a11 release notes](../releases/0.16.0a11.md) | Explore synthetic fluorescence restoration and compare it with the retained bead workflow. |
 | [0.16.0a10 release notes](../releases/0.16.0a10.md) | Review recent workflows, live Crop bounds and explicit reader refresh. |
 | [0.16.0a9 release notes](../releases/0.16.0a9.md) | Review startup recovery, canvas gestures, progress and Crop viewer fixes. |
 | [0.16.0a8 release notes](../releases/0.16.0a8.md) | Review Windows update methods, multi-workspace recovery and inspection improvements. |
@@ -28,9 +29,9 @@ task sequences.
 | [Colocalization metrics](colocalization-metrics.md) | Read exact Pearson, Manders, and Costes definitions and compatibility limits. |
 | [RACC-like index](racc-index.md) | Understand the regression geometry, parameters, and failure cases. |
 | [Object association](association-metrics.md) | Distinguish overlap, nearest-centroid, and event-region measurements. |
-| [Example workflows](example-workflows.md) | Choose one of 35 guided examples, including linked image review, detection, tracking, registration and separate developer/testing workflows. |
+| [Example workflows](example-workflows.md) | Find a guided workflow for restoration, segmentation, measurement and other analysis tasks. |
 | [Linked image review](image-review.md) | Review aligned paired inputs with presentation-only recipes, controls and explicit RGB rendering boundaries. |
-| [Bundled sample data](sample-data.md) | Choose one of 34 deterministic samples. |
+| [Bundled sample data](sample-data.md) | Find a deterministic sample by name, axes and purpose. |
 | [Workflow and export contract](workflow-contract.md) | Understand schema 6 SourceItems, compute and bypass intent, shared-executor Python/CLI, and version-5 batch artifacts. |
 | [Supported input and output](import-export.md) | Select a format and review metadata/dtype limitations. |
 | [Cache and memory](cache-memory.md) | Understand responsiveness and RAM behavior. |

@@ -1,6 +1,6 @@
 # Example Workflows
 
-VIPP 0.16.0a10 contains **35** registered example workflows under:
+VIPP 0.16.0a11 contains **36** registered example workflows under:
 
 ```text
 examples/
@@ -8,6 +8,13 @@ examples/
 
 They are intended for regression tests, screenshots, tutorials, and manual
 review.
+
+!!! info "New in 0.16.0a11: 3D fluorescence restoration"
+    Under **Open example…**, search for **fluorescence cells** to restore
+    filaments and rings in a simulated cell stack. The original small
+    comparison is still available: search for **beads** to compare RL and
+    RL-TV side by side. This brings the catalogue to **36**. See
+    [how to inspect both examples](../workflows/psf-deconvolution.md#bundled-examples).
 
 !!! info "New in 0.16.0a4"
     Four **Image Review** examples bring the catalogue to
@@ -90,6 +97,13 @@ instead asks for a working folder before opening the configured batch workspace.
 
 ## Workflow Index
 
+### Restoration examples — updated in 0.16.0a11
+
+| File | Inputs | Purpose |
+| --- | --- | --- |
+| `synthetic-3d-deconvolution-rl-tv.json` | Synthetic fluorescence cells and their simulated PSF | Restore a noisy cell stack with 3D RL-TV. Inspect the restored filaments before and after per-plane background subtraction and smoothing. |
+| `synthetic-3d-rl-tv-comparison.json` | Compact 3D bead volume and synthetic measured-style PSF | New filename for the original comparison: one float32 input feeds ordinary RL and RL-TV at 25 iterations each. |
+
 ### New in 0.16.0a4
 
 | File | Inputs | Purpose |
@@ -152,7 +166,6 @@ for the label-preserving example.
 | `synthetic-colocalization-overlap.json` | synthetic colocalization | **New in 0.15.0a5:** whole-image and ROI-masked overlays/metrics, Boolean overlap masks, 3D cleanup and connected-region measurements. |
 | `synthetic-object-colocalization-association.json` | synthetic colocalization | Object colocalization, label overlap, nearest distance, event localization, and merged tables. |
 | `synthetic-deconvolution-rl-tv.json` | 2D deconvolution image plus measured PSF | 2D measured-PSF restoration with ordinary RL and RL-TV. |
-| `synthetic-3d-deconvolution-rl-tv.json` | 3D deconvolution volume plus 3D measured PSF | Volumetric PSF-aware restoration with one shared visible float32 Preserve conversion feeding both 25-iteration branches at the authored `1e-12` filter epsilon. |
 
 ## Launcher Names
 
@@ -162,8 +175,8 @@ Use:
 python scripts\launch_vipp_intensity_workflow.py <name>
 ```
 
-Use `--list` to print your version's exact IDs. The table lists the 0.16.0a10 IDs
-and marks newly added examples:
+Use `--list` to print your version's exact IDs. The list below reflects the
+0.16.0a11 catalogue.
 
 | ID | Example title |
 | --- | --- |
@@ -194,7 +207,8 @@ and marks newly added examples:
 | `colocalization-overlap` | Colocalization, Overlap & Object Counts (**New in 0.15.0a5**) |
 | `object-colocalization` | Object Colocalization Association |
 | `deconvolution-2d` | 2D Richardson-Lucy / TV Deconvolution |
-| `deconvolution-3d` | 3D Richardson-Lucy / TV Deconvolution |
+| `deconvolution-3d` | Restore synthetic fluorescence cells (3D RL-TV) (updated in 0.16.0a11; replaces the earlier bead workflow at this ID) |
+| `deconvolution-3d-compare` | Compare 3D RL and RL-TV on beads (retained under this ID in 0.16.0a11) |
 | `registration-translation` | Subpixel 2D Registration (new in 0.16.0a2) |
 | `registration-rigid-3d` | Anisotropic 3D Rigid Registration (new in 0.16.0a2) |
 | `registration-time-series` | Whole-volume XYZ Drift Correction (new in 0.16.0a2) |

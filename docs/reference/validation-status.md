@@ -5,6 +5,20 @@ qualification separate from carried-forward scientific and installer records.
 It is a claim boundary, not a certificate that every node, reader, or workflow
 is validated for every assay.
 
+## 0.16.0a11 scope and evidence
+
+The [0.16.0a11 release](https://github.com/rensutheart/napari-vipp/releases/tag/v0.16.0a11)
+adds a synthetic fluorescence-cell restoration example and its simulated PSF,
+and retains the earlier small RL/RL-TV bead comparison. The
+[qualification declaration](https://github.com/rensutheart/napari-vipp/blob/v0.16.0a11/docs/release-qualification-baseline.md)
+separates changed sample/example checks from carried-forward scientific,
+GPU and installer evidence. The example's later background subtraction and
+smoothing operate per XY plane, not as 3D cleanup. A visually improved phantom
+does not validate a microscope PSF, biological assay or general reconstruction
+accuracy; real bead-PSF and representative microscopy evidence remains separate.
+No AI features or Apple GPU runtime support are added. See the
+[release overview](../releases/0.16.0a11.md).
+
 ## 0.16.0a10 scope and evidence
 
 The [0.16.0a10 release](https://github.com/rensutheart/napari-vipp/releases/tag/v0.16.0a10)

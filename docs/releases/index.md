@@ -4,6 +4,15 @@ Release notes describe behavior that changes when VIPP is upgraded. They are
 not a substitute for validating an analysis on representative and held-out
 data.
 
+## 0.16.0a11 alpha
+
+[Read the 0.16.0a11 overview](0.16.0a11.md) for the synthetic fluorescence-cell
+restoration workflow, its paired simulated PSF and the retained bead comparison.
+This is an example-focused alpha, not a bug-fix rollup or a new restoration
+algorithm. All AI application features remain excluded. Use the
+[GitHub release](https://github.com/rensutheart/napari-vipp/releases/tag/v0.16.0a11)
+and [PyPI page](https://pypi.org/project/napari-vipp/0.16.0a11/).
+
 ## 0.16.0a10 alpha
 
 [Read the 0.16.0a10 overview](0.16.0a10.md) for recent-workflow history,

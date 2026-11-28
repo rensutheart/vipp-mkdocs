@@ -8,14 +8,14 @@ This manual has two publication tracks and release-numbered snapshots.
 | **nightly** | Documentation built from this repository's `main` branch | Previewing unreleased docs and interfaces |
 | **0.x.y…** | Immutable snapshot published for a particular release | Reopening old workflows or reporting exact methods |
 
-This manual covers VIPP **0.16.0a10**. Use the
-[canonical GitHub release](https://github.com/rensutheart/napari-vipp/releases/tag/v0.16.0a10)
+This manual covers VIPP **0.16.0a11**. Use the
+[canonical GitHub release](https://github.com/rensutheart/napari-vipp/releases/tag/v0.16.0a11)
 for the exact manual-install wheel, unsigned Windows installer, separate
 unsigned Apple Silicon and Intel macOS packages, checksums and qualification
-evidence. Use the [PyPI 0.16.0a10 page](https://pypi.org/project/napari-vipp/0.16.0a10/)
+evidence. Use the [PyPI 0.16.0a11 page](https://pypi.org/project/napari-vipp/0.16.0a11/)
 for an exact package pin. The nightly manual may describe later unreleased work.
 
-[0.16.0a10](../releases/0.16.0a10.md) retains
+[0.16.0a11](../releases/0.16.0a11.md) retains
 workflow, batch-config and manifest schema 6 from 0.15.0a3, including verified resume.
 Earlier manifests cannot supply the new recovery evidence. New operations and
 reproduction references still require a compatible runtime; unchanged schema
@@ -37,7 +37,7 @@ selector in the site header. If they differ:
 - install the release described by the manual in a separate environment.
 
 Do not assume a workflow saved by one alpha release is compatible with another.
-VIPP 0.16.0a10 writes workflow schema version 6, batch configuration version 6,
+VIPP 0.16.0a11 writes workflow schema version 6, batch configuration version 6,
 and manifest schema version 6; workflow versions 1 and 2 are rejected. Valid schema-3
 workflows load with explicit CPU intent, schema-4 workflows retain authored
 compute intent, and schema-5 workflows retain canonical SourceItem evidence.
@@ -47,6 +47,16 @@ cached scientific results. Recalculate and compare graph structure, parameters,
 selected items, reader/backend, axes, channels, physical grids, dynamic ports,
 compute request, node behavior, actual backend, and results on known sample
 data. See the [workflow contract](workflow-contract.md).
+
+## Move from 0.16.0a10 to 0.16.0a11
+
+Keep original workflows and data. Schema numbers and operation algorithms are
+unchanged. The bundled `deconvolution-3d` launcher now opens the fluorescence-cell
+restoration workflow; use `deconvolution-3d-compare` for the earlier bead
+comparison. Saved workflow copies keep their authored nodes and parameters,
+rather than being replaced by a newer template. The added PSF is simulated,
+and the example's later cleanup runs per XY plane. See the
+[0.16.0a11 release notes](../releases/0.16.0a11.md).
 
 ## Move from 0.16.0a9 to 0.16.0a10
 
