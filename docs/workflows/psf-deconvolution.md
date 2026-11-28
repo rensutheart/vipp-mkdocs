@@ -286,10 +286,27 @@ treat the ends of a slider as validated parameter limits.
 
 ## Bundled examples
 
-| Example | Purpose |
-| --- | --- |
-| `deconvolution-2d` | 2D measured PSF with RL and RL-TV parallel branches. |
-| `deconvolution-3d` | `ZYX` measured PSF and volumetric restoration branches sharing one visible `float32` Preserve conversion, with 25 authored iterations and `filter_epsilon=1e-12`. |
+**Restore synthetic fluorescence cells (3D RL-TV)** (unreleased): open
+**Open example…** and search for **fluorescence cells**. The stack and the
+PSF used to blur it are bundled, so no files or GPU are needed.
+
+1. Select the blurred input. In the upper-left cell, look for small rings
+   near the dark centre and curved filaments around it.
+2. Choose **Calculate**, then select **Richardson-Lucy TV Deconvolution**.
+   Compare the same slice or projection at the same contrast limits. The
+   restoration uses the prepared 3D PSF and ten iterations.
+3. Follow the graph through background subtraction and Gaussian smoothing,
+   both applied per XY plane. Comparing these outputs with the RL-TV result
+   shows which changes come from restoration and which from later processing.
+
+To explore execution speed on a supported GPU, switch to **Custom** and
+use [**Find fastest**](../how-to/choose-compute.md). It times alternatives
+on your machine; it does not choose the best restoration settings.
+
+For a direct **RL versus RL-TV** comparison, choose `deconvolution-2d` or
+**Compare 3D RL and RL-TV on beads** (`deconvolution-3d-compare`, unreleased).
+Both branches of the compact 3D example use the same intensity input, PSF
+and 25 iterations. In 0.16.0a10, this bead comparison is `deconvolution-3d`.
 
 Real bead-PSF and representative microscopy validation remains a high-priority
 evidence gap; see [validation status](../reference/validation-status.md).

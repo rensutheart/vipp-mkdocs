@@ -8,6 +8,15 @@ bimodal threshold gallery. They are available inside
 Image Source > Source = sample
 ```
 
+!!! info "Unreleased: fluorescence restoration samples"
+    **VIPP synthetic fluorescence cells** contains three cell-like structures
+    with curved filaments, dark centres and small rings. **VIPP synthetic
+    fluorescence PSF** is the known Gaussian point-spread function used
+    to blur them, not an experimentally measured PSF. Both are available under
+    **Image Source** or together under **File → Open Sample → VIPP synthetic
+    fluorescence restoration**. The [3D restoration example](../workflows/psf-deconvolution.md#bundled-examples)
+    connects the pair for you.
+
 !!! info "New in 0.16.0a4"
     Eight aligned image-review inputs bring the sample inventory to
     **34**: red/green 2D intensities, a 3D intensity and Boolean mask, time-series
@@ -63,6 +72,7 @@ File > Open Sample > VIPP synthetic microscopy samples
 | `VIPP synthetic measured PSF` | `YX` | 2D measured-PSF-like kernel for PSF preparation. |
 | `VIPP synthetic 3D deconvolution volume` | `ZYX` | 3D blurred/noisy volume for volumetric restoration review. |
 | `VIPP synthetic 3D measured PSF` | `ZYX` | 3D measured-PSF-like kernel for volumetric deconvolution. |
+| `VIPP synthetic fluorescence cells` / `VIPP synthetic fluorescence PSF` | `ZYX` | Unreleased: blurred, noisy 16 × 512 × 512 intensity stack and its 9 × 17 × 17 kernel. Both use 0.30 × 0.10 × 0.10 µm sampling (Z, Y, X). |
 | `VIPP synthetic GPU segmentation cleanup` | `CZYX` | Four 3D objects, one removable 19-voxel speck, and one enclosed 31-voxel cavity for the portable GPU segmentation and Boolean mask-cleanup example. |
 | `VIPP synthetic threshold gallery` | `ZYX` | Compact noisy phantom with separated background and foreground populations for global/local threshold inspection, including Minimum Threshold. |
 | `VIPP synthetic 2D template detection` | `TCYX` | New in 0.16.0a3: known repeated patterns, a nearby pair, incomplete border copy and an absent site. Select T=1 and C=1. |
@@ -86,7 +96,8 @@ Use the [registration examples](../how-to/register-images.md#start-with-a-known-
 for their connected workflows and known synthetic motion. Together with the
 16 original microscopy samples and four detection/tracking samples above,
 these form the earlier 26-sample catalogue in 0.16.0a3. The eight image-review
-inputs added in 0.16.0a4 bring the current total to 34.
+inputs added in 0.16.0a4 bring the released total to 34. The unreleased
+fluorescence restoration pair brings it to **36**.
 
 ## Documentation Samples Versus Core Samples
 
