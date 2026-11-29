@@ -82,6 +82,11 @@ Hover the row or thumbnail for scope, resolution, algorithm, byte count,
 elapsed time, backend choice, and failure details. Keyboard **What's This**
 help and screen readers receive the same information.
 
+!!! note "Unreleased"
+    When preview contrast uses CPU fallback or fails, select **Details** in
+    the status bar for the affected preview names and the reported reason
+    for each.
+
 The shared toolbar reports the active node, backend, and statistics phase.
 **Cancel** takes effect at the next safe boundary; a GPU kernel or exact
 NumPy percentile call may need to finish first. No partial contrast limit is
