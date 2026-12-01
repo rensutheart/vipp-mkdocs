@@ -1,11 +1,16 @@
 # Node Index
 
-This page lists all **146 operation specifications** registered by
-`NODE_LIBRARY` in 0.16.0a11. The palette exposes **144**: the two
+This page lists all **147 operation specifications** registered by
+`NODE_LIBRARY` in 0.16.0a12. The palette exposes **145**: the two
 legacy scatter raster operations remain loadable but are hidden from new-node
 selection. The 0.16.0a1 additions are **Grow Regions from Seeds — CellProfiler
 Propagation** and six [CellProfiler compartment stages](cellprofiler-compartments.md);
 0.15.0a5 has **126** specifications and **124** palette nodes.
+
+!!! info "New in 0.16.0a12"
+    **Extract Time Point** selects a zero-based frame on an explicit time axis
+    under **Image Data → Axes & Regions** and is included in the counts above.
+    See [channel and axis controls](channel-axis-controls.md#extract-one-time-point).
 
 !!! info "New in 0.16.0a3"
     **Template Match**, **Find Peaks**, and **Detect Spots per Frame** are
@@ -36,7 +41,7 @@ image/mesh type downstream. Its format menu and **Batch Output**'s menu follow
 the connected input; see [mesh saving](../workflows/mask-to-mesh.md#save-the-mesh).
 
 !!! info "Scope of this reference"
-    Titles and families follow the 0.16.0a11 source registry.
+    Titles and families follow the 0.16.0a12 source registry.
     Input and output summaries describe the ordinary/default ports; `Split Channels`,
     `Split Axis`, `Born-Wolf PSF`, and other multi-output nodes can resolve ports
     from runtime data. Parameter widgets, defaults, and bounds in the installed
@@ -61,9 +66,9 @@ fall back, or fail. See the
 [0.15.0a3 CPU/GPU operation matrix](../how-to/choose-compute.md#gpu-regions-in-0150a3)
 for the accelerated node families and their current public regions.
 
-| Family | Nodes |
+| Family | Palette nodes |
 | --- | ---: |
-| Image Data | 32 |
+| Image Data | 33 |
 | Filtering | 19 |
 | Segmentation | 22 |
 | Morphology | 16 |
@@ -73,7 +78,7 @@ for the accelerated node families and their current public regions.
 | Label Operations | 10 |
 | Intensity & Contrast | 5 |
 | Projection | 3 |
-| **Total** | **144** |
+| **Total** | **145** |
 
 ## Image Data
 
@@ -129,6 +134,7 @@ These three CPU nodes are new in 0.16.0a2. See
 | --- | --- | --- | --- |
 | `Crop Stack` | image, mask, or labels | same as input | Crop explicit Y/X and optional Z edges while preserving T/C, graph-port type, calibration, and origin; an eligible sole direct local OME-Zarr source can read only the retained window. |
 | `Select Axis Slice` | array | any | Keep or select an index/range along an axis. |
+| [`Extract Time Point`](channel-axis-controls.md#extract-one-time-point) (new in 0.16.0a12) | image, mask, or labels | same as input | Select one zero-based index on an explicit time axis and remove that axis from the output. |
 | `Split Axis` | array | dynamic outputs | Split time, z, or other non-channel axes. |
 | `Reorder Axes` | array | same as input | Transpose pixels and their existing axis records into a reviewed order; does not rename axes. |
 | `Set Pixel Size / Units` | array | same as input | Repair or define physical calibration. |
