@@ -5,6 +5,18 @@ qualification separate from carried-forward scientific and installer records.
 It is a claim boundary, not a certificate that every node, reader, or workflow
 is validated for every assay.
 
+## 0.16.0a12 scope and evidence
+
+The [0.16.0a12 release](https://github.com/rensutheart/napari-vipp/releases/tag/v0.16.0a12)
+focuses on sample-menu datasets, calibrated slice navigation, source-view
+framing and explicit time-point extraction. Use the
+[qualification declaration](https://github.com/rensutheart/napari-vipp/blob/v0.16.0a12/docs/release-qualification-baseline.md)
+to distinguish checks of those changed domains from carried-forward scientific,
+GPU and installer evidence. A correct slider position or synthetic frame
+selection does not establish biological validity, independent algorithm
+validation or fresh-machine installer acceptance. No AI features or Apple GPU
+runtime support are added. See the [release overview](../releases/0.16.0a12.md).
+
 ## 0.16.0a11 scope and evidence
 
 The [0.16.0a11 release](https://github.com/rensutheart/napari-vipp/releases/tag/v0.16.0a11)

@@ -28,9 +28,9 @@ deliberately absent site should not appear in the detection table.
 
 1. Check the source axes, pixel/voxel spacing and units. Use **Select Axis Slice**
    for the intended timepoint and **Extract Channel** for the intended channel.
-   In the unreleased build, you can use [**Extract Time Point**](../reference/channel-axis-controls.md#extract-one-time-point)
-   to select the frame directly. The resulting image must have explicit `YX`
-   or `ZYX` axes.
+   In 0.16.0a12, [**Extract Time Point**](../reference/channel-axis-controls.md#extract-one-time-point)
+   selects one frame directly from an explicitly declared time axis. The
+   resulting image must have explicit `YX` or `ZYX` axes.
 2. Branch that selected image into **Crop Stack**. Crop tightly around one
    complete, distinctive example of the desired pattern. Keep Z for a 3D
    template; a projection is a different scientific input.

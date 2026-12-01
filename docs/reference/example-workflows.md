@@ -1,6 +1,6 @@
 # Example Workflows
 
-VIPP 0.16.0a11 contains **36** registered example workflows under:
+VIPP 0.16.0a12 contains **36** registered example workflows under:
 
 ```text
 examples/
@@ -176,7 +176,7 @@ python scripts\launch_vipp_intensity_workflow.py <name>
 ```
 
 Use `--list` to print your version's exact IDs. The list below reflects the
-0.16.0a11 catalogue.
+0.16.0a12 catalogue.
 
 | ID | Example title |
 | --- | --- |

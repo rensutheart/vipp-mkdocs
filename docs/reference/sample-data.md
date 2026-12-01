@@ -1,6 +1,6 @@
 # Sample Data
 
-VIPP 0.16.0a11 includes **36** deterministic microscopy-style samples, including a
+VIPP 0.16.0a12 includes **36** deterministic microscopy-style samples, including a
 bimodal threshold gallery. They are available inside
 `Image Source`:
 
@@ -13,8 +13,8 @@ Image Source > Source = sample
     with curved filaments, dark centres and small rings. **VIPP synthetic
     fluorescence PSF** is the known Gaussian point-spread function used
     to blur them, not an experimentally measured PSF. Both are available under
-    **Image Source** or together under **File → Open Sample → VIPP synthetic
-    fluorescence restoration**. The [3D restoration example](../workflows/psf-deconvolution.md#bundled-examples)
+    **Image Source** or together under **File → Open Sample → napari-vipp →
+    VIPP synthetic fluorescence restoration**. The [3D restoration example](../workflows/psf-deconvolution.md#bundled-examples)
     connects the pair for you.
 
 !!! info "New in 0.16.0a4"
@@ -22,8 +22,8 @@ Image Source > Source = sample
     **34**: red/green 2D intensities, a 3D intensity and Boolean mask, time-series
     intensity and categorical labels, and an explicit RGB volume with a numeric
     synthetic 0–1 index. Open the paired [review examples](../how-to/review-images.md).
-    The index is not a computed RACC result. These samples also have a separate
-    napari sample menu entry, **VIPP synthetic image-review samples**.
+    The index is not a computed RACC result. In 0.16.0a12, choose the matching
+    **VIPP image review** pair under **File → Open Sample → napari-vipp**.
 
 !!! info "New in 0.16.0a3"
     **VIPP synthetic 2D template
@@ -47,17 +47,21 @@ measurement plots**: 60 isolated ellipses in one calibrated image for the
 This is the normal route when building or adapting a workflow. The sample menu
 then lists every bundled sample without adding raw layers to napari first.
 
-Napari's sample-data menu is still useful when you want to inspect raw sample
-layers directly. In VIPP 0.16.0a11 and earlier, use:
+## Open raw samples in napari
 
-```text
-File > Open Sample > VIPP synthetic microscopy samples
-```
+In 0.16.0a12, choose **File → Open Sample → napari-vipp → VIPP synthetic 3D
+volume** to open a single calibrated Z stack. For another task, choose its
+named entry:
 
-**Unreleased.** Choose **File → Open Sample → napari-vipp → VIPP synthetic 3D
-volume** to open a single calibrated Z stack. The registration, tracking, and
-image-review entries now open individual datasets or pairs on compatible grids.
-The full catalogue is available in the Image Source node's **sample** mode.
+- **VIPP registration** entries open a 3D rigid pair, 2D translation pair,
+  XYZ drift time series or drift labels.
+- **VIPP tracking** entries open **3D labels** or **2D spots**.
+- **VIPP image review** entries open **3D intensity and mask**, **2D channels**,
+  **Time series**, or **3D RGB and index**.
+
+These entries open individual datasets or pairs on compatible grids, rather
+than unrelated stacks together. The full catalogue remains available in the
+Image Source node's **sample** mode.
 
 ## Bundled Samples
 
@@ -94,8 +98,8 @@ The full catalogue is available in the Image Source node's **sample** mode.
 0.16.0a2 adds six registration samples: reference and
 moving images for a 2D subpixel pair, reference and moving volumes for a 3D rigid
 pair, a two-channel XYZ drift time series, and its companion label series. They
-are available through **Image Source** and the separate napari sample-data entry
-**VIPP synthetic registration samples**.
+are available through **Image Source** and the named **VIPP registration**
+entries under **File → Open Sample → napari-vipp**.
 
 Use the [registration examples](../how-to/register-images.md#start-with-a-known-answer-example)
 for their connected workflows and known synthetic motion. Together with the

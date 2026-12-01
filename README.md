@@ -40,7 +40,7 @@ python scripts/check_manual.py --application-repo ../napari-vipp
 
 ## Versions
 
-Read the [VIPP 0.16.0a11 overview](docs/releases/0.16.0a11.md) for this
+Read the [VIPP 0.16.0a12 overview](docs/releases/0.16.0a12.md) for this
 release's changes. For the hosted manual, choose
 [stable](https://rensutheart.github.io/vipp-mkdocs/stable/) or
 [nightly](https://rensutheart.github.io/vipp-mkdocs/nightly/) to match your app.

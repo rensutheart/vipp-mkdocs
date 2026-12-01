@@ -5,6 +5,7 @@ task sequences.
 
 | Page | Use |
 | --- | --- |
+| [0.16.0a12 release notes](../releases/0.16.0a12.md) | Review focused sample menus, calibrated navigation and explicit time-point selection. |
 | [0.16.0a11 release notes](../releases/0.16.0a11.md) | Explore synthetic fluorescence restoration and compare it with the retained bead workflow. |
 | [0.16.0a10 release notes](../releases/0.16.0a10.md) | Review recent workflows, live Crop bounds and explicit reader refresh. |
 | [0.16.0a9 release notes](../releases/0.16.0a9.md) | Review startup recovery, canvas gestures, progress and Crop viewer fixes. |
@@ -19,7 +20,7 @@ task sequences.
 | [Fiji/ImageJ compatibility](fiji-imagej-compatibility.md) | Choose explicit compatibility operations, match reference versions and distinguish numerical evidence from source-aligned targets. |
 | [Seeded segmentation](seeded-segmentation.md) | Compare CellProfiler Propagation with existing 3D watershed; check inputs, intensity scale and calibration limits. |
 | [CellProfiler compartment profile](cellprofiler-compartments.md) | Match the statistics paper's smoothing, nuclear objects, competing seeds, cell filtering and cytoplasm definition. |
-| [Channel and axis controls](channel-axis-controls.md) | Split/extract channels, compose RGB, resize axes, and supply acquisition metadata. |
+| [Channel and axis controls](channel-axis-controls.md) | Extract a time point or channel, split axes, compose RGB, resize axes, and supply acquisition metadata. |
 | [Registration and image comparison](registration.md) | Estimate and apply whole-volume transforms, preserve labels, and compare valid overlap (new in 0.16.0a2). |
 | [Template matching and peaks](detection.md) | Locate fixed-orientation patterns, interpret calibrated scores and export detection tables (new in 0.16.0a3). |
 | [Time-series tracking](tracking.md) | Link frame-local detections or object centroids, review trajectories and interpret calibrated motion (new in 0.16.0a3). |
