@@ -596,6 +596,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,29 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/0.16.0a12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    0.16.0a12
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -3376,6 +3401,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#open-raw-samples-in-napari" class="md-nav__link">
+    <span class="md-ellipsis">
+      Open raw samples in napari
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#bundled-samples" class="md-nav__link">
     <span class="md-ellipsis">
       Bundled Samples
@@ -3915,6 +3949,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#open-raw-samples-in-napari" class="md-nav__link">
+    <span class="md-ellipsis">
+      Open raw samples in napari
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#bundled-samples" class="md-nav__link">
     <span class="md-ellipsis">
       Bundled Samples
@@ -3966,7 +4009,7 @@
 
 
 <h1 id="sample-data">Sample Data<a class="headerlink" href="#sample-data" title="Permanent link">&para;</a></h1>
-<p>VIPP 0.16.0a11 includes <strong>36</strong> deterministic microscopy-style samples, including a
+<p>VIPP 0.16.0a12 includes <strong>36</strong> deterministic microscopy-style samples, including a
 bimodal threshold gallery. They are available inside
 <code>Image Source</code>:</p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Image Source &gt; Source = sample
@@ -3977,8 +4020,8 @@ bimodal threshold gallery. They are available inside
 with curved filaments, dark centres and small rings. <strong>VIPP synthetic
 fluorescence PSF</strong> is the known Gaussian point-spread function used
 to blur them, not an experimentally measured PSF. Both are available under
-<strong>Image Source</strong> or together under <strong>File → Open Sample → VIPP synthetic
-fluorescence restoration</strong>. The <a href="../../workflows/psf-deconvolution/#bundled-examples">3D restoration example</a>
+<strong>Image Source</strong> or together under <strong>File → Open Sample → napari-vipp →
+VIPP synthetic fluorescence restoration</strong>. The <a href="../../workflows/psf-deconvolution/#bundled-examples">3D restoration example</a>
 connects the pair for you.</p>
 </div>
 <div class="admonition info">
@@ -3987,8 +4030,8 @@ connects the pair for you.</p>
 <strong>34</strong>: red/green 2D intensities, a 3D intensity and Boolean mask, time-series
 intensity and categorical labels, and an explicit RGB volume with a numeric
 synthetic 0–1 index. Open the paired <a href="../../how-to/review-images/">review examples</a>.
-The index is not a computed RACC result. These samples also have a separate
-napari sample menu entry, <strong>VIPP synthetic image-review samples</strong>.</p>
+The index is not a computed RACC result. In 0.16.0a12, choose the matching
+<strong>VIPP image review</strong> pair under <strong>File → Open Sample → napari-vipp</strong>.</p>
 </div>
 <div class="admonition info">
 <p class="admonition-title">New in 0.16.0a3</p>
@@ -4010,10 +4053,20 @@ measurement plots</strong>: 60 isolated ellipses in one calibrated image for the
 <a href="../../how-to/plot-measurement-results/">plotting example</a>.</p>
 <p>This is the normal route when building or adapting a workflow. The sample menu
 then lists every bundled sample without adding raw layers to napari first.</p>
-<p>Napari's sample-data menu is still useful when you want to inspect raw sample
-layers directly:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>File &gt; Open Sample &gt; VIPP synthetic microscopy samples
-</span></code></pre></div>
+<h2 id="open-raw-samples-in-napari">Open raw samples in napari<a class="headerlink" href="#open-raw-samples-in-napari" title="Permanent link">&para;</a></h2>
+<p>In 0.16.0a12, choose <strong>File → Open Sample → napari-vipp → VIPP synthetic 3D
+volume</strong> to open a single calibrated Z stack. For another task, choose its
+named entry:</p>
+<ul>
+<li><strong>VIPP registration</strong> entries open a 3D rigid pair, 2D translation pair,
+  XYZ drift time series or drift labels.</li>
+<li><strong>VIPP tracking</strong> entries open <strong>3D labels</strong> or <strong>2D spots</strong>.</li>
+<li><strong>VIPP image review</strong> entries open <strong>3D intensity and mask</strong>, <strong>2D channels</strong>,
+  <strong>Time series</strong>, or <strong>3D RGB and index</strong>.</li>
+</ul>
+<p>These entries open individual datasets or pairs on compatible grids, rather
+than unrelated stacks together. The full catalogue remains available in the
+Image Source node's <strong>sample</strong> mode.</p>
 <h2 id="bundled-samples">Bundled Samples<a class="headerlink" href="#bundled-samples" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -4155,8 +4208,8 @@ layers directly:</p>
 <p>0.16.0a2 adds six registration samples: reference and
 moving images for a 2D subpixel pair, reference and moving volumes for a 3D rigid
 pair, a two-channel XYZ drift time series, and its companion label series. They
-are available through <strong>Image Source</strong> and the separate napari sample-data entry
-<strong>VIPP synthetic registration samples</strong>.</p>
+are available through <strong>Image Source</strong> and the named <strong>VIPP registration</strong>
+entries under <strong>File → Open Sample → napari-vipp</strong>.</p>
 <p>Use the <a href="../../how-to/register-images/#start-with-a-known-answer-example">registration examples</a>
 for their connected workflows and known synthetic motion. Together with the
 16 original microscopy samples and four detection/tracking samples above,
@@ -4191,7 +4244,7 @@ workflow on representative real data and independent references.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 28, 2026 21:24:32 UTC">November 28, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 09:11:07 UTC">December 1, 2026</span>
   </span>
 
     

@@ -596,6 +596,8 @@
       
         
       
+        
+      
     
     
     
@@ -639,6 +641,29 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/0.16.0a12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    0.16.0a12
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -4494,12 +4519,18 @@
 
 
 <h1 id="node-index">Node Index<a class="headerlink" href="#node-index" title="Permanent link">&para;</a></h1>
-<p>This page lists all <strong>146 operation specifications</strong> registered by
-<code>NODE_LIBRARY</code> in 0.16.0a11. The palette exposes <strong>144</strong>: the two
+<p>This page lists all <strong>147 operation specifications</strong> registered by
+<code>NODE_LIBRARY</code> in 0.16.0a12. The palette exposes <strong>145</strong>: the two
 legacy scatter raster operations remain loadable but are hidden from new-node
 selection. The 0.16.0a1 additions are <strong>Grow Regions from Seeds — CellProfiler
 Propagation</strong> and six <a href="../cellprofiler-compartments/">CellProfiler compartment stages</a>;
 0.15.0a5 has <strong>126</strong> specifications and <strong>124</strong> palette nodes.</p>
+<div class="admonition info">
+<p class="admonition-title">New in 0.16.0a12</p>
+<p><strong>Extract Time Point</strong> selects a zero-based frame on an explicit time axis
+under <strong>Image Data → Axes &amp; Regions</strong> and is included in the counts above.
+See <a href="../channel-axis-controls/#extract-one-time-point">channel and axis controls</a>.</p>
+</div>
 <div class="admonition info">
 <p class="admonition-title">New in 0.16.0a3</p>
 <p><strong>Template Match</strong>, <strong>Find Peaks</strong>, and <strong>Detect Spots per Frame</strong> are
@@ -4531,7 +4562,7 @@ image/mesh type downstream. Its format menu and <strong>Batch Output</strong>'s 
 the connected input; see <a href="../../workflows/mask-to-mesh/#save-the-mesh">mesh saving</a>.</p>
 <div class="admonition info">
 <p class="admonition-title">Scope of this reference</p>
-<p>Titles and families follow the 0.16.0a11 source registry.
+<p>Titles and families follow the 0.16.0a12 source registry.
 Input and output summaries describe the ordinary/default ports; <code>Split Channels</code>,
 <code>Split Axis</code>, <code>Born-Wolf PSF</code>, and other multi-output nodes can resolve ports
 from runtime data. Parameter widgets, defaults, and bounds in the installed
@@ -4558,13 +4589,13 @@ for the accelerated node families and their current public regions.</p>
 <thead>
 <tr>
 <th>Family</th>
-<th style="text-align: right;">Nodes</th>
+<th style="text-align: right;">Palette nodes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Image Data</td>
-<td style="text-align: right;">32</td>
+<td style="text-align: right;">33</td>
 </tr>
 <tr>
 <td>Filtering</td>
@@ -4604,7 +4635,7 @@ for the accelerated node families and their current public regions.</p>
 </tr>
 <tr>
 <td><strong>Total</strong></td>
-<td style="text-align: right;"><strong>144</strong></td>
+<td style="text-align: right;"><strong>145</strong></td>
 </tr>
 </tbody>
 </table>
@@ -4755,6 +4786,12 @@ flags. See <a href="../../how-to/track-objects/">Track objects and spots</a> and
 <td>array</td>
 <td>any</td>
 <td>Keep or select an index/range along an axis.</td>
+</tr>
+<tr>
+<td><a href="../channel-axis-controls/#extract-one-time-point"><code>Extract Time Point</code></a> (new in 0.16.0a12)</td>
+<td>image, mask, or labels</td>
+<td>same as input</td>
+<td>Select one zero-based index on an explicit time axis and remove that axis from the output.</td>
 </tr>
 <tr>
 <td><code>Split Axis</code></td>
@@ -5816,7 +5853,7 @@ older summaries retain their legacy calculations until explicit upgrade.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 28, 2026 21:24:32 UTC">November 28, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 09:11:07 UTC">December 1, 2026</span>
   </span>
 
     
