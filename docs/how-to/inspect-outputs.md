@@ -249,6 +249,11 @@ hiding slice-specific noise or z-merging. Review at least:
 Use **Link napari/VIPP sliders** when synchronized slice navigation is useful.
 Turn it off when the inspector should remain on a fixed reference slice.
 
+**Unreleased.** The VIPP sliders follow the displayed image's calibrated
+slice positions. Napari's own sliders still span all loaded layers, including
+hidden layers. When a new Image Source changes the field of view, VIPP fits the
+new image. Recalculating the same view preserves your pan and zoom.
+
 ## Review manual results after upstream changes
 
 Manual/cached nodes become stale after a relevant upstream or parameter change.

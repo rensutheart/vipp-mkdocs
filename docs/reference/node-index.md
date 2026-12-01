@@ -129,6 +129,7 @@ These three CPU nodes are new in 0.16.0a2. See
 | --- | --- | --- | --- |
 | `Crop Stack` | image, mask, or labels | same as input | Crop explicit Y/X and optional Z edges while preserving T/C, graph-port type, calibration, and origin; an eligible sole direct local OME-Zarr source can read only the retained window. |
 | `Select Axis Slice` | array | any | Keep or select an index/range along an axis. |
+| [`Extract Time Point`](channel-axis-controls.md#extract-one-time-point) (unreleased) | image, mask, or labels | same as input | Select one zero-based index on a declared time axis and remove that axis from the output. |
 | `Split Axis` | array | dynamic outputs | Split time, z, or other non-channel axes. |
 | `Reorder Axes` | array | same as input | Transpose pixels and their existing axis records into a reviewed order; does not rename axes. |
 | `Set Pixel Size / Units` | array | same as input | Repair or define physical calibration. |

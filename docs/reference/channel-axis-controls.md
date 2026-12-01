@@ -9,11 +9,25 @@ infer biological channel identity from dimension length.
 | Need | Node |
 | --- | --- |
 | One scalar channel | Extract Channel |
+| One time point | Extract Time Point (unreleased) |
 | Separate graph outputs for every semantic channel | Split Channels |
 | Separate time points, Z slices, or another non-channel axis | Split Axis |
 | A channel-last RGB image | Composite → RGB |
 | Resize spatial dimensions | Rescale Axes |
 | Supply missing acquisition facts | Set Microscope Metadata |
+
+## Extract one time point
+
+!!! info "Unreleased"
+    **Extract Time Point** is under **Image Data → Axes & Regions**.
+
+Connect an image, mask, or label stack with a declared time (`T`) axis. Set
+**Time point** to the zero-based index, where `0` selects the first frame.
+The output contains that frame with `T` removed. The other axes keep their
+order and calibration. For example, `TCZYX` becomes `CZYX`.
+
+Use **Select Axis Slice** to keep a range of time points or to select along
+another axis.
 
 ## Composite → RGB
 

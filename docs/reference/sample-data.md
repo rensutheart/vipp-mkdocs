@@ -48,11 +48,16 @@ This is the normal route when building or adapting a workflow. The sample menu
 then lists every bundled sample without adding raw layers to napari first.
 
 Napari's sample-data menu is still useful when you want to inspect raw sample
-layers directly:
+layers directly. In VIPP 0.16.0a11 and earlier, use:
 
 ```text
 File > Open Sample > VIPP synthetic microscopy samples
 ```
+
+**Unreleased.** Choose **File → Open Sample → napari-vipp → VIPP synthetic 3D
+volume** to open a single calibrated Z stack. The registration, tracking, and
+image-review entries now open individual datasets or pairs on compatible grids.
+The full catalogue is available in the Image Source node's **sample** mode.
 
 ## Bundled Samples
 
